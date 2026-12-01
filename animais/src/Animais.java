@@ -37,5 +37,5 @@ public abstract class Animais{
 
     public abstract void alimentar();
 
-    public abstract void emitirsom();
+    public abstract void emitirSom();
 }

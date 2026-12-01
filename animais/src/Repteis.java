@@ -13,11 +13,11 @@ public class Repteis extends Animais {
     }
 
     //Métodos
-    public Repteis(double peso, int idade, int membros, String Escamas){
+    public Repteis(double peso, int idade, int membros, String escamas){
         setPeso(peso);
         setIdade(idade);
         setMembros(membros);
-        setEscamas(Escamas);
+        setEscamas(escamas);
     }
     
 
@@ -29,7 +29,7 @@ public class Repteis extends Animais {
         System.out.println("Comendo Vegetais");
     }
 
-    public void emitirsom(){
+    public void emitirSom(){
         System.out.println("Sons de Répteis");
     }
 }

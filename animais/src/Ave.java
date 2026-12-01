@@ -28,7 +28,7 @@ public class Ave extends Animais {
         System.out.println("Comendo Sementes");
     }
 
-    public void emitirsom(){
+    public void emitirSom(){
         System.out.println("Barulhos de aves");
     }
 

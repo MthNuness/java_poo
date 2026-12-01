@@ -28,7 +28,7 @@ public class Peixe extends Animais {
         System.out.println("Comendo algas");
     }
 
-    public void emitirsom(){
+    public void emitirSom(){
         System.out.println("Peixe não faz som");
     }
 
