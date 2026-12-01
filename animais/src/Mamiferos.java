@@ -30,6 +30,6 @@ public class Mamiferos extends Animais {
     }
 
     public void emitirsom(){
-        System.out.println("Sons de mamiferos");
+        System.out.println("Sons de Mamiferos");
     }
 }
