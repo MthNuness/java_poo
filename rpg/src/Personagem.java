@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public abstract class Personagem {
+public abstract class Personagem implements Menu {
     
     //Atributos
     private String nome;
@@ -66,10 +66,13 @@ public abstract class Personagem {
         setPocoes(pocoes);
     }
 
+    @Override
     public abstract void atacar(Personagem alvo);
 
+    @Override
     public abstract void atacarEsp(Personagem alvo);
 
+    @Override
     public void receberDano(Personagem atacante){
         if(this.getVida() <= 0){
             System.out.println(this.getNome() + " já está morto");
@@ -78,6 +81,7 @@ public abstract class Personagem {
         }
     }
 
+    @Override
     public void receberDanoEsp(Personagem atacante){
         if(this.getVida() <= 0){
             System.out.println(this.getNome() + " já está morto");
@@ -86,18 +90,20 @@ public abstract class Personagem {
         }
     }
 
+    @Override
     public void curar(){
-        if(this.getVida() > 0 && this.getPocoes() > 0){
-            System.out.println(this.getNome() + " puxa uma de suas poções de cura e consegue se recuperar");
-            this.vida += 15;
-            this.setPocoes(getPocoes() - 1);
-        }else if(this.getPocoes() < 0){
-            System.out.println("Suas poções acabaram");
-        }else{
-            System.out.println("Você está morto");
-        }
+    if(this.getVida() <= 0){
+        System.out.println("Você está morto");
+    }else if(this.getPocoes() <= 0){
+        System.out.println("Suas poções acabaram");
+    }else{
+        System.out.println(this.getNome() + " puxa uma de suas poções de cura e consegue se recuperar");
+        this.setVida(getVida() + 15);
+        this.setPocoes(getPocoes() - 1);
     }
+}
 
+    @Override
     public void status(){
         System.out.println("");
         System.out.println("======================================");
@@ -110,6 +116,7 @@ public abstract class Personagem {
         System.out.println("");
     }
 
+    @Override 
     public void luta(Scanner sc, Personagem alvo){
         System.out.println("");
         System.out.println("======================================");
