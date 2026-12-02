@@ -11,12 +11,21 @@ public class Main{
         Personagem merlin = new Mago("Merlin");
 
         //Teste
-        for(; merlin.getVida() > 0 && thor.getVida() > 0;){
-
+        while(thor.getVida() > 0 && merlin.getVida() > 0){
             thor.luta(sc, merlin);
+            thor.status();
             merlin.status();
+
+            if(merlin.getVida() <= 0){
+                break;
+            }
+
             merlin.luta(sc, thor);
             thor.status();
+            merlin.status();
         }
+
+        Personagem vencedor = thor.getVida() > 0 ? thor : merlin;
+        System.out.println(vencedor.getNome() + " venceu a luta");
     }
 }

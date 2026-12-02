@@ -2,7 +2,7 @@ public class Guerreiro extends Personagem {
 
     //Método
     public Guerreiro(String nome){
-        super(nome, 150, 5, 10, 20);
+        super(nome, 150, 5, 10, 20, 2);
     }
 
     @Override 

@@ -4,7 +4,7 @@ public abstract class Personagem {
     
     //Atributos
     private String nome;
-    private int vida, mana, dano, danoEsp;
+    private int vida, mana, dano, danoEsp, pocoes;
 
     //Getters
     public String getNome(){
@@ -25,6 +25,10 @@ public abstract class Personagem {
 
     public int getDanoEsp(){
         return danoEsp;
+    }
+
+    public int getPocoes(){
+        return pocoes;
     }
 
     //Setters
@@ -48,13 +52,18 @@ public abstract class Personagem {
         this.danoEsp = danoEsp;
     }
 
+    public void setPocoes(int pocoes){
+        this.pocoes = Math.max(pocoes, 0);
+    }
+
     //Método
-    public Personagem(String nome, int vida, int mana, int dano, int danoEsp){
+    public Personagem(String nome, int vida, int mana, int dano, int danoEsp, int pocoes){
         setNome(nome);
         setVida(vida);
         setMana(mana);
         setDano(dano);
         setDanoEsp(danoEsp);
+        setPocoes(pocoes);
     }
 
     public abstract void atacar(Personagem alvo);
@@ -74,6 +83,18 @@ public abstract class Personagem {
             System.out.println(this.getNome() + " já está morto");
         }else {
             this.setVida(getVida() - atacante.getDanoEsp());
+        }
+    }
+
+    public void curar(){
+        if(this.getVida() > 0 && this.getPocoes() > 0){
+            System.out.println(this.getNome() + " puxa uma de suas poções de cura e consegue se recuperar");
+            this.vida += 15;
+            this.setPocoes(getPocoes() - 1);
+        }else if(this.getPocoes() < 0){
+            System.out.println("Suas poções acabaram");
+        }else{
+            System.out.println("Você está morto");
         }
     }
 
@@ -97,6 +118,7 @@ public abstract class Personagem {
         System.out.println("");
         System.out.println("[ 1 ] GOLPE");
         System.out.println("[ 2 ] ATAQUE ESPECIAL");
+        System.out.println("[ 3 ] CURAR");
         System.out.println("");
         System.out.print("FAÇA A SUA ESCOLHA:");
         int valor = sc.nextInt();
@@ -107,6 +129,11 @@ public abstract class Personagem {
             case 2:
                 this.atacarEsp(alvo);
                 break;
+            case 3:
+                this.curar();
+                break;
+            default:
+            System.out.println("Opção inválida, você perdeu a vez!");
         }
     }
 }

@@ -2,7 +2,7 @@ public class Mago extends Personagem {
 
     //Métodos
     public Mago(String nome){
-        super(nome, 75, 10, 5, 30);
+        super(nome, 75, 10, 5, 30, 4);
     }
 
     @Override 
