@@ -31,18 +31,11 @@ public abstract class Personagem {
     }
 
     public void setVida(int vida){
-        this.vida = vida;
-
-        if(this.getVida() <= 0){
-            setVida(0);
-        }
+        this.vida = Math.max(vida, 0);
     }
 
     public void setMana(int mana){
-        this.mana = mana;
-        if(this.mana <= 0){
-            setMana(0);
-        }
+        this.mana = Math.max(mana, 0);
     }
 
     public void setDano(int dano){
