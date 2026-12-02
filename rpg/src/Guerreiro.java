@@ -21,7 +21,7 @@ public class Guerreiro extends Personagem {
             if(this.getMana() == 0){
                 System.out.println("Sua mana acabou seu ataque falhou");
             }else{
-                System.out.println(this.getNome() + " puxa sua espada com mais força do que o normal, a água ao redor começa a evaporar quando chamas negras aparecem em sua espada, lentamente ele carrega essas chamas e dispara um corte profundo em " + alvo.getNome());
+                System.out.println(this.getNome() + " puxa sua espada com mais força do que o normal, a água ao redor começa a evaporar quando chamas negras aparecem em sua espada, lentamente ele carrega essas chamas e despara um corte profundo em " + alvo.getNome());
                 alvo.receberDanoEsp(this);
                 this.setMana(getMana() - 1);
             }
