@@ -11,7 +11,7 @@ Repositório onde guardo os projetos que faço durante meu aprendizado de Java. 
 - **livros** - Exercício que utiliza o relacionamento entre classes para desenvolver duas classes (Pessoa e Livro). O programa permite que o usuário crie uma pessoa e um livro personalizado, associe a pessoa ao livro e realize ações como avançar, voltar e folhear páginas, simulando a leitura de um livro.
 - **escola** - Primeiro contato com o conceito de herança. Desenvolvo um código básico com três classes distintas (Aluno, Professor e Funcionário), cada uma com suas características específicas, mas compartilhando atributos e métodos definidos na classe Pessoas, utilizando a herança para reutilizar e organizar o código.
 - **animais** - Primeiro contato com o conceito de polimorfismo. Desenvolvo um código que utiliza o polimorfismo de sobreposição (sobrescrita de métodos) para implementar os mesmos três métodos (locomover(), alimentar() e emitirSom()) de maneiras diferentes em cada classe derivada, utilizando a herança para demonstrar como diferentes objetos podem apresentar comportamentos distintos por meio dos mesmos métodos.
-- **rpg** - utilizo Herança, polimorfismo, relacionamento entre classes
+- **rpg** - Utilizo conceitos de herança, polimorfismo, relacionamento entre classes e interfaces para desenvolver um jogo de RPG com duas classes de personagens: Guerreiros e Magos. O programa permite que o usuário crie personagens com nomes personalizados e atributos predefinidos, além de participar de batalhas por turnos contra outro personagem também criado pelo usuário.
 
 ## Como rodar
 
