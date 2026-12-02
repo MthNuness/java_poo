@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public abstract class Personagem {
     
     //Atributos
@@ -47,6 +49,14 @@ public abstract class Personagem {
     }
 
     //Método
+    public Personagem(String nome, int vida, int mana, int dano, int danoEsp){
+        setNome(nome);
+        setVida(vida);
+        setMana(mana);
+        setDano(dano);
+        setDanoEsp(danoEsp);
+    }
+
     public abstract void atacar(Personagem alvo);
 
     public abstract void atacarEsp(Personagem alvo);
@@ -64,6 +74,39 @@ public abstract class Personagem {
             System.out.println(this.getNome() + " já está morto");
         }else {
             this.setVida(getVida() - atacante.getDanoEsp());
+        }
+    }
+
+    public void status(){
+        System.out.println("");
+        System.out.println("======================================");
+        System.out.println("                STATUS                ");
+        System.out.println("======================================");
+        System.out.println("");
+        System.out.println("Nome: " + this.getNome());
+        System.out.println("Vida: " + this.getVida());
+        System.out.println("Mana: " + this.getMana());
+        System.out.println("");
+    }
+
+    public void luta(Scanner sc, Personagem alvo){
+        System.out.println("");
+        System.out.println("======================================");
+        System.out.println("                 LUTA                 ");
+        System.out.println("======================================");
+        System.out.println("");
+        System.out.println("[ 1 ] GOLPE");
+        System.out.println("[ 2 ] ATAQUE ESPECIAL");
+        System.out.println("");
+        System.out.print("FAÇA A SUA ESCOLHA:");
+        int valor = sc.nextInt();
+        switch(valor){
+            case 1:
+                this.atacar(alvo);
+                break;
+            case 2:
+                this.atacarEsp(alvo);
+                break;
         }
     }
 }
