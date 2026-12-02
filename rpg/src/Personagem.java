@@ -47,11 +47,7 @@ public abstract class Personagem {
     }
 
     //Método
-    public abstract void atacar();
-
     public abstract void defender();
 
-    public abstract void feitico();
-
-    public abstract void classe();
+    public abstract void receberDano();
 }
