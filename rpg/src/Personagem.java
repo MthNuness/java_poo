@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public abstract class Personagem {
     
     //Atributos
@@ -47,6 +49,8 @@ public abstract class Personagem {
     }
 
     //Método
+    public abstract void lutar(Scanner sc);
+
     public abstract void defender();
 
     public abstract void receberDano();
