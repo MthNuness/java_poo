@@ -18,12 +18,16 @@ public class Player extends Personagem{
         int valor = sc.nextInt();
     }
 
-    public  void defender(){
+    public void atacar(Guerreiro alvo){}
 
-    }
+    public void atacarEsp(Guerreiro alvo){}
 
-    public  void receberDano(){
+    public void atacar(Mago alvo){}
 
-    }
+    public void atacarEsp(Mago alvo){}
+
+    public void defender(Mago Alvo){}
+
+    public void defender(Guerreiro alvo){}
     
 }

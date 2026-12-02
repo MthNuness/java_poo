@@ -51,7 +51,8 @@ public abstract class Personagem {
     //Método
     public abstract void lutar(Scanner sc);
 
-    public abstract void defender();
+    public abstract void defender(Guerreiro alvo);
 
-    public abstract void receberDano();
+    public abstract void defender(Mago alvo);
+
 }
