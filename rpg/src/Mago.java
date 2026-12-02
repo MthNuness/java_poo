@@ -1,4 +1,4 @@
-public class Mago extends Player {
+public class Mago extends Personagem {
 
     //Métodos
     public Mago(String nome){
@@ -9,42 +9,16 @@ public class Mago extends Player {
         setMana(12);
     }
 
-    @Override
-    public void atacar(Guerreiro alvo){
-        System.out.println("O " + this.getNome() + " puxa seu cajado e bate ele na nuca do " + alvo.getNome());
-
-        alvo.receberDano(null);
+    public void atacar(Personagem alvo){
+        System.out.println(this.getNome() + " utiliza seu cajado como porrete e disfere um ataque contra " + alvo.getNome());
+        alvo.receberDano(this);
     }
 
-    @Override
-    public void atacarEsp(Guerreiro alvo){
-        System.out.println("O " + this.getNome() + " puxa seu cajado e começa a conjurar uma enorme bola de fogo semelhante ao sol, ele prepara ela calmamente até que ele atira sobre o corpo de " + alvo.getNome());
-
-        alvo.receberDanoEsp(null);
-    }
-
-    public void receberDano(Guerreiro alvo){
-        if (getVida() > 0 ){
-            setVida(getVida() - alvo.getDano());
+    public void atacarEsp(Personagem alvo){
+        if(this.getMana() == 0){
+            System.out.println("Sua mana acabou seu ataque falhou");
         }else{
-            System.out.println(getNome() + " já esta morto");
-        }
-
-        if(getVida() < 0){
-            setVida(0);
+            alvo.receberDanoEsp(this);
         }
     }
-
-    public void receberDanoEsp(Guerreiro alvo){
-        if (getVida() > 0 ){
-            setVida(getVida() - alvo.getDanoEsp());
-        }else{
-            System.out.println(getNome() + " já esta morto");
-        }
-
-        if(getVida() < 0){
-            setVida(0);
-        }
-    }
-    
 }

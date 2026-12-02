@@ -1,5 +1,3 @@
-import java.util.Scanner;
-
 public abstract class Personagem {
     
     //Atributos
@@ -34,10 +32,17 @@ public abstract class Personagem {
 
     public void setVida(int vida){
         this.vida = vida;
+
+        if(this.getVida() <= 0){
+            setVida(0);
+        }
     }
 
     public void setMana(int mana){
         this.mana = mana;
+        if(this.mana <= 0){
+            setMana(0);
+        }
     }
 
     public void setDano(int dano){
@@ -53,7 +58,19 @@ public abstract class Personagem {
 
     public abstract void atacarEsp(Personagem alvo);
 
-    public void receberDano(){
-        
+    public void receberDano(Personagem atacante){
+        if(this.getVida() <= 0){
+            System.out.println(this.getNome() + " já está morto");
+        }else {
+            this.setVida(getVida() - atacante.getDano());
+        }
+    }
+
+    public void receberDanoEsp(Personagem atacante){
+        if(this.getVida() <= 0){
+            System.out.println(this.getNome() + " já está morto");
+        }else {
+            this.setVida(getVida() - atacante.getDanoEsp());
+        }
     }
 }
