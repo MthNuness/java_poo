@@ -49,10 +49,11 @@ public abstract class Personagem {
     }
 
     //Método
-    public abstract void lutar(Scanner sc);
+    public abstract void atacar(Personagem alvo);
 
-    public abstract void defender(Guerreiro alvo);
+    public abstract void atacarEsp(Personagem alvo);
 
-    public abstract void defender(Mago alvo);
-
+    public void receberDano(){
+        
+    }
 }
