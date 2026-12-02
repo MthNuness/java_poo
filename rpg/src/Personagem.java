@@ -4,7 +4,7 @@ public abstract class Personagem {
     
     //Atributos
     private String nome;
-    private int vida, nivel, mana, dano;
+    private int vida, mana, dano, danoEsp;
 
     //Getters
     public String getNome(){
@@ -15,16 +15,16 @@ public abstract class Personagem {
         return vida;
     }
 
-    public int getNivel(){
-        return nivel;
-    }
-
     public int getMana(){
         return mana;
     }
 
     public int getDano(){
         return dano;
+    }
+
+    public int getDanoEsp(){
+        return danoEsp;
     }
 
     //Setters
@@ -36,16 +36,16 @@ public abstract class Personagem {
         this.vida = vida;
     }
 
-    public void setNivel(int nivel){
-        this.nivel = nivel;
-    }
-
     public void setMana(int mana){
         this.mana = mana;
     }
 
     public void setDano(int dano){
         this.dano = dano;
+    }
+
+    public void setDanoEsp(int danoEsp){
+        this.danoEsp = danoEsp;
     }
 
     //Método

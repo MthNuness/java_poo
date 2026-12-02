@@ -6,13 +6,13 @@ public class Player extends Personagem{
     @Override 
     public void lutar(Scanner sc){
         System.out.println("========================================");
-        System.out.println("         SEU OPONENTE É UM MAGO         ");
+        System.out.println("             UMA LUTA COMEÇA            ");
         System.out.println("========================================");
         System.out.println("");
         System.out.println("");
-        System.out.println("[ 1 ] Golpe com arma");
-        System.out.println("[ 2 ] Ataque especial");
-        System.out.println("[ 3 ] Defender");
+        System.out.println("[ 1 ] GOLPE COM ARMA");
+        System.out.println("[ 2 ] ATAQUE ESPECIAL");
+        System.out.println("[ 3 ] DEFENDER");
         System.out.println("");
         System.out.println("TOME SUA DECISÃO: ");
         int valor = sc.nextInt();
