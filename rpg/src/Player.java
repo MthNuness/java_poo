@@ -16,6 +16,7 @@ public class Player extends Personagem{
         System.out.println("");
         System.out.println("TOME SUA DECISÃO: ");
         int valor = sc.nextInt();
+        
     }
 
     public void atacar(Guerreiro alvo){}

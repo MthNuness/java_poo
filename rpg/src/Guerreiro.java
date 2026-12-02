@@ -23,49 +23,6 @@ public class Guerreiro extends Player {
         alvo.receberDanoEsp(null);
     }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
     public void receberDano(Mago alvo){
         if (getVida() > 0 ){
             setVida(getVida() - alvo.getDano());
