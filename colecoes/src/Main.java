@@ -23,8 +23,21 @@ public class Main {
         listaDeObjetos.add(obj3); numeros.add(15);
         listaDeObjetos.add(obj4); numeros.add(10);
         
-        
+        //Tamanho
+        int quant = listaDeObjetos.size();
+        int quant1 = numeros.size();
+        System.out.println(quant);
+        System.out.println(quant1);
 
+        //Recuperar ou acessar
+        Usuario primeiro1 = listaDeObjetos.get(0);    int numero1 = numeros.get(0);
+        Usuario ultimo = listaDeObjetos.get(quant - 1);   int ultimoNumero = numeros.get(quant - 1);
+
+        System.out.println(primeiro1.getNome());           System.out.println(numero1);
+        System.out.println(ultimo.getNome());              System.out.println(ultimoNumero);
+
+        //Remover
+        
 
 
 
