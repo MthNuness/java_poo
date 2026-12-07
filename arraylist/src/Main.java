@@ -30,13 +30,17 @@ public class Main {
         System.out.println(quant1);
 
         //Recuperar ou acessar
-        Usuario primeiro1 = listaDeObjetos.get(0);    int numero1 = numeros.get(0);
-        Usuario ultimo = listaDeObjetos.get(quant - 1);   int ultimoNumero = numeros.get(quant - 1);
+        Usuario primeiro = listaDeObjetos.get(0);         int numero1 = numeros.get(0);
+        Usuario quarto = listaDeObjetos.get(quant - 1);   int ultimoNumero = numeros.get(quant - 1);
 
-        System.out.println(primeiro1.getNome());           System.out.println(numero1);
-        System.out.println(ultimo.getNome());              System.out.println(ultimoNumero);
+        System.out.println(primeiro.getNome());           System.out.println(numero1);
+        System.out.println(quarto.getNome());             System.out.println(ultimoNumero);
 
         //Remover
+        Usuario terceiro = listaDeObjetos.get(3);         int numero3 = numeros.get(3);
+        listaDeObjetos.remove(terceiro);                  numeros.remove(3);
+        System.out.println(terceiro.getNome());           System.out.println(numero3);
+        
         
 
 
