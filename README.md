@@ -12,6 +12,10 @@ Repositório onde guardo os projetos que faço durante meu aprendizado de Java. 
 - **escola** - Primeiro contato com o conceito de herança. Desenvolvo um código básico com três classes distintas (Aluno, Professor e Funcionário), cada uma com suas características específicas, mas compartilhando atributos e métodos definidos na classe Pessoas, utilizando a herança para reutilizar e organizar o código.
 - **animais** - Primeiro contato com o conceito de polimorfismo. Desenvolvo um código que utiliza o polimorfismo de sobreposição (sobrescrita de métodos) para implementar os mesmos três métodos (locomover(), alimentar() e emitirSom()) de maneiras diferentes em cada classe derivada, utilizando a herança para demonstrar como diferentes objetos podem apresentar comportamentos distintos por meio dos mesmos métodos.
 - **rpg** - Utilizo conceitos de herança, polimorfismo, relacionamento entre classes e interfaces para desenvolver um jogo de RPG com duas classes de personagens: Guerreiros e Magos. O programa permite que o usuário crie personagens com nomes personalizados e atributos predefinidos, além de participar de batalhas por turnos contra outro personagem também criado pelo usuário.
+- **arraylist** - Testando conceitos básicos de Coleções
+- **hashset** - Testando conceitos básicos de Coleções
+- **treeset** - Testando conceitos básicos de Coleções
+- **hashmap** - Testando conceitos básicos de Map
 
 ## Como rodar
 
