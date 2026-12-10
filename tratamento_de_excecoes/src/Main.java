@@ -11,7 +11,7 @@ public class Main{
         }
 
         catch(AutoralException e){
-             System.out.println(e.getMessage());
+             System.out.println("Erro geral ao tentar utilizar entrada ou parcelas erradas " + e.getMessage());
         }
 
     }
