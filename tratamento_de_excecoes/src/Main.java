@@ -10,7 +10,7 @@ public class Main{
             System.out.println(f.Parcela());
         }
 
-        catch(RuntimeException e){
+        catch(AutoralException e){
              System.out.println(e.getMessage());
         }
 
