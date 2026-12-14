@@ -26,6 +26,7 @@ public class Main {
                 System.out.println("Dá próxima vez digite apenas números por favor" + erro.getMessage() + " Tente novamente.");
             }
         }
+        sc.close();
     }
 }
 
