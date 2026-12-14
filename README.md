@@ -16,6 +16,7 @@ Repositório onde guardo os projetos que faço durante meu aprendizado de Java. 
 - **hashset** - Testando conceitos básicos de Coleções
 - **treeset** - Testando conceitos básicos de Coleções
 - **hashmap** - Testando conceitos básicos de Map
+- **tratamento_de_excecoes** - Testano conceitos básicos de Tratamento de exceções (Try, catch, throw e throws), e criano um exceção personalizada.
 
 ## Como rodar
 
