@@ -15,15 +15,20 @@ public class Main {
         nomes[3] = "Carla";
         nomes[4] = "Pedro";
 
-        System.out.println("Qual usuário você deseja ver? ");
+        System.out.print("Qual usuário você deseja ver? ");
         String usuario = sc.nextLine();
 
         try{
             int u = Integer.parseInt(usuario);
             System.out.println("O nome do " + u + "º " + " é: " + nomes[u]);
         }catch(NumberFormatException erro){
-            System.out.println("Digite apenas um número de 0 a 4.");
+            System.out.println("Digite apenas números.");
+        }catch(ArrayIndexOutOfBoundsException erro){
+            System.out.println("Digite apenas número de 0 a 4");
+        }finally{
+            System.out.println("Consulta encerrada");
         }
+        
         sc.close();
     }   
 }
