@@ -20,6 +20,7 @@ Repositório onde guardo os projetos que faço durante meu aprendizado de Java. 
 - **ex_tratamento_de_excecoes** - Diversos exercícios voltados ao treinamento de tratamento de exceções, com níveis de dificuldade progressivos.
     - **ex01** - Uso de tratamento de exceções para detectar se o segundo número informado pelo usuário é zero.
     - **ex02** - Pergunto a idade do usuário e transformo ela de String para int, após isso verifico se é possível a conversão e caso não for peço informo o erro e peço para o usuário tentar novamente.
+    - **ex03** - Utilizo arrays para armazenar diversos nomes e permitir que o usuário escolha qual deseja visualizar. O programa converte a resposta de String para int, verifica se a conversão é possível e se a opção escolhida corresponde a um nome existente. Por fim, utilizo o finally para exibir uma mensagem de encerramento, independentemente do resultado da execução.
 
 ## Como rodar
 
