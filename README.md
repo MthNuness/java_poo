@@ -18,7 +18,7 @@ Repositório onde guardo os projetos que faço durante meu aprendizado de Java. 
 - **hashmap** - Testando conceitos básicos de Map
 - **tratamento_de_excecoes** - Testano conceitos básicos de Tratamento de exceções (Try, catch, throw e throws), e criano um exceção personalizada.
 - **ex_tratamento_de_excecoes** - Diversos exercícios voltados ao treinamento de tratamento de exceções, com níveis de dificuldade progressivos.
-    -**ex01** - Uso de tratamento de exceções para detectar se o segundo número informado pelo usuário é zero.
+    - **ex01** - Uso de tratamento de exceções para detectar se o segundo número informado pelo usuário é zero.
 
 ## Como rodar
 

@@ -20,5 +20,6 @@ public class Main {
             System.out.println("Não coloque o número zero " + erro.getMessage());
         }
         
+        sc.close();
     }
 }
