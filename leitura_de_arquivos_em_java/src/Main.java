@@ -16,13 +16,11 @@ public class Main{
             leitor = new BufferedReader(leitorArquivo);
 
             String linha = leitor.readLine(); //Ler a primeira linha
-            System.out.println(linha); 
-
-            linha = leitor.readLine(); //Ler a segunda linha
-            System.out.println(linha); 
-
-            linha = leitor.readLine(); //Ler a terceira linha
-            System.out.println(linha); 
+            
+            while (linha != null) {
+                System.out.println(linha);
+                linha = leitor.readLine();
+            }
 
 
         }catch(Exception erro){
